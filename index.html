@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pet Showp</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon">🐾</span>
+      <span class="logo-text">PetShowp</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+    <a href="#contato" class="nav-cta">Agendar agora</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+  </nav>
+
+  <section class="hero" id="inicio">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">✨ O melhor cuidado para o seu melhor amigo</p>
+      <h1 class="hero-title">
+        Seu pet merece <br />
+        <em>o Melhor</em>
+      </h1>
+      <p class="hero-subtitle">
+        Banho, tosa, consultas veterinárias e muito carinho — tudo em um só lugar, 
+        com profissionais apaixonados por animais.
+      </p>
+      <div class="hero-actions">
+        <a href="#contato" class="btn btn-primary">Agendar consulta grátis</a>
+        <a href="#servicos" class="btn btn-ghost">Ver serviços →</a>
+      </div>
+    </div>
+
+    <div class="hero-visual" role="img" aria-label="Cachorro feliz">
+      <div class="pet-card-float">
+        <span>🐶</span>
+        <span>Max está pronto!</span>
+      </div>
+      <div class="hero-pet-emoji">🐕</div>
+      <div class="badge-float badge-1">
+        <strong>4.9★</strong>
+        <span>Google Reviews</span>
+      </div>
+      <div class="badge-float badge-2">
+        <strong>+2.000</strong>
+        <span>pets felizes</span>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>role para baixo</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <section class="sobre" id="sobre">
+    <div class="container">
+      <div class="sobre-grid">
+
+        <div class="sobre-text">
+          <span class="section-tag">Nossa história</span>
+          <h2 class="section-title">Cuidando de pets<br/>desde <em>2026</em></h2>
+          <p>
+            A PetShowp nasceu do amor da veterinária Dra.Beatriz Estefano pelos animais. 
+            O que começou como uma pequena clínica de bairro cresceu para se tornar o pet shop 
+            mais querido da cidade, unindo medicina veterinária, estética e produtos premium 
+            sob um mesmo teto.
+          </p>
+          <p>
+            Nossa missão é simples: oferecer o mesmo carinho que você dá ao seu bichinho, 
+            com a expertise técnica que ele merece.
+          </p>
+          <a href="#contato" class="btn btn-primary">Conheça nossa equipe</a>
+        </div>
+
+        <div class="sobre-stats">
+          <div class="stat-card">
+            <span class="stat-num" data-target="2000">0</span>
+            <span class="stat-plus">+</span>
+            <span class="stat-label">Pets atendidos</span>
+          </div>
+          <div class="stat-card stat-card--accent">
+            <span class="stat-num" data-target="14">0</span>
+            <span class="stat-label">Anos de experiência</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" data-target="98">0</span>
+            <span class="stat-plus">%</span>
+            <span class="stat-label">Clientes satisfeitos</span>
+          </div>
+          <div class="stat-card stat-card--accent">
+            <span class="stat-num" data-target="8">0</span>
+            <span class="stat-label">Especialistas</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="servicos" id="servicos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">O que oferecemos</span>
+        <h2 class="section-title">Serviços completos<br/>para o seu <em>pet</em></h2>
+        <p class="section-desc">Do banho relaxante à consulta especializada — temos tudo que seu animal precisa para viver bem.</p>
+      </div>
+
+      <div class="cards-grid">
+
+        <div class="service-card">
+          <div class="card-icon-wrap">
+            <span class="card-icon">🛁</span>
+          </div>
+          <h3>Banho & Tosa</h3>
+          <p>Banho com produtos naturais, secagem profissional e tosa personalizada para cada raça e estilo.</p>
+          <ul class="card-features">
+            <li>✓ Produtos hipoalergênicos</li>
+            <li>✓ Secagem individual</li>
+            <li>✓ Perfume especial</li>
+          </ul>
+          <a href="#contato" class="card-link">Agendar →</a>
+        </div>
+
+        <div class="service-card service-card--featured">
+          <div class="card-badge">Mais popular</div>
+          <div class="card-icon-wrap">
+            <span class="card-icon">🩺</span>
+          </div>
+          <h3>Consulta Veterinária</h3>
+          <p>Equipe veterinária completa para check-ups de rotina, vacinação, exames e tratamentos especializados.</p>
+          <ul class="card-features">
+            <li>✓ Clínica geral e especialidades</li>
+            <li>✓ Vacinação atualizada</li>
+            <li>✓ Exames laboratoriais</li>
+          </ul>
+          <a href="#contato" class="card-link">Agendar →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="card-icon-wrap">
+            <span class="card-icon">🐾</span>
+          </div>
+          <h3>Hotel Pet</h3>
+          <p>Hospedagem com todo conforto, monitoramento 24h e atividades recreativas para seu pet não sentir saudade.</p>
+          <ul class="card-features">
+            <li>✓ Câmeras de monitoramento</li>
+            <li>✓ Recreação diária</li>
+            <li>✓ Alimentação personalizada</li>
+          </ul>
+          <a href="#contato" class="card-link">Agendar →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="card-icon-wrap">
+            <span class="card-icon">🛒</span>
+          </div>
+          <h3>Loja de Produtos</h3>
+          <p>Rações premium, acessórios, brinquedos, roupinhas e medicamentos selecionados pelos nossos veterinários.</p>
+          <ul class="card-features">
+            <li>✓ Marcas premium</li>
+            <li>✓ Rações indicadas por vet</li>
+            <li>✓ Entrega em domicílio</li>
+          </ul>
+          <a href="#contato" class="card-link">Ver produtos →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="card-icon-wrap">
+            <span class="card-icon">✂️</span>
+          </div>
+          <h3>Estética Avançada</h3>
+          <p>Tratamentos especiais: hidratação, tintura pet-friendly, limpeza de ouvidos e corte de unhas.</p>
+          <ul class="card-features">
+            <li>✓ Hidratação profunda</li>
+            <li>✓ Coloração segura</li>
+            <li>✓ Spa relaxante</li>
+          </ul>
+          <a href="#contato" class="card-link">Agendar →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="card-icon-wrap">
+            <span class="card-icon">🎓</span>
+          </div>
+          <h3>Adestramento</h3>
+          <p>Treinamento positivo com adestrador certificado para cães de todas as idades e temperamentos.</p>
+          <ul class="card-features">
+            <li>✓ Método positivo</li>
+            <li>✓ Individual ou em grupo</li>
+            <li>✓ Relatório de evolução</li>
+          </ul>
+          <a href="#contato" class="card-link">Agendar →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="depoimentos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Quem ama, indica</span>
+        <h2 class="section-title">O que dizem nossos <em>clientes</em></h2>
+      </div>
+      <div class="dep-grid">
+        <div class="dep-card">
+          <p>"A PetShowp cuida do meu Toby há 3 anos. Nunca vi um lugar tão carinhoso e profissional. Sinto total segurança em deixar meu bebê aqui!"</p>
+          <div class="dep-author">
+            <div class="dep-avatar">MF</div>
+            <div>
+              <strong>Daniely R.</strong>
+              <span>Tutora do Toby 🐩</span>
+            </div>
+          </div>
+          <div class="dep-stars">★★★★★</div>
+        </div>
+        <div class="dep-card dep-card--accent">
+          <p>"Minha gata Luna precisou de cirurgia de emergência e a equipe foi incrível — rápida, atenciosa e super transparente sobre tudo. Gratidão eterna!"</p>
+          <div class="dep-author">
+            <div class="dep-avatar">RC</div>
+            <div>
+              <strong>Rafael E.</strong>
+              <span>Tutor da Luna 🐕</span>
+            </div>
+          </div>
+          <div class="dep-stars">★★★★★</div>
+        </div>
+        <div class="dep-card">
+          <p>"Adestramento do Zeus mudou nossas vidas! Em 2 meses ele parou de latir e pular nas pessoas. Recomendo de olhos fechados."</p>
+          <div class="dep-author">
+            <div class="dep-avatar">JS</div>
+            <div>
+              <strong>Luiz E.</strong>
+              <span>Tutor do Frank 🐱</span>
+            </div>
+          </div>
+          <div class="dep-stars">★★★★★</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contato" id="contato">
+    <div class="container">
+      <div class="contato-grid">
+
+        <div class="contato-info">
+          <span class="section-tag section-tag--light">Fale conosco</span>
+          <h2 class="section-title">Vamos cuidar<br/>do seu <em>pet</em> juntos</h2>
+          <p>Entre em contato e receba uma consulta inicial gratuita. Nossa equipe responde em até 2 horas nos dias úteis.</p>
+
+          <div class="info-items">
+            <div class="info-item">
+              <span class="info-icon">📍</span>
+              <div>
+                <strong>Endereço</strong>
+                <span>Rua das Flores, 420 — Centro, Biguaçu/SC</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">📞</span>
+              <div>
+                <strong>Telefone & WhatsApp</strong>
+                <span>(48) 99661-5805</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">🕐</span>
+              <div>
+                <strong>Horário de funcionamento</strong>
+                <span>Seg–Sex: 8h–19h | Sáb: 8h–16h</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">✉️</span>
+              <div>
+                <strong>E-mail</strong>
+                <span>petshowp2026@gmail.com</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contato-form-wrap">
+          <form class="contato-form" id="contatoForm" novalidate>
+            <h3>Agende ou tire uma dúvida</h3>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nome">Nome completo *</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome" />
+                <span class="form-error" id="erro-nome"></span>
+              </div>
+              <div class="form-group">
+                <label for="pet">Nome do pet *</label>
+                <input type="text" id="pet" name="pet" placeholder="Nome do bichinho" />
+                <span class="form-error" id="erro-pet"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">E-mail *</label>
+              <input type="email" id="email" name="email" placeholder="seu@email.com" />
+              <span class="form-error" id="erro-email"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="telefone">Telefone / WhatsApp</label>
+              <input type="tel" id="telefone" name="telefone" placeholder="(48) 99999-9999" />
+            </div>
+
+            <div class="form-group">
+              <label for="servico">Serviço desejado *</label>
+              <select id="servico" name="servico">
+                <option value="">Selecione um serviço</option>
+                <option value="banho-tosa">Banho & Tosa</option>
+                <option value="consulta">Consulta Veterinária</option>
+                <option value="hotel">Hotel Pet</option>
+                <option value="estetica">Estética Avançada</option>
+                <option value="adestramento">Adestramento</option>
+                <option value="loja">Loja / Produtos</option>
+                <option value="outro">Outro</option>
+              </select>
+              <span class="form-error" id="erro-servico"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="mensagem">Mensagem *</label>
+              <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte um pouco sobre seu pet e o que precisa..."></textarea>
+              <span class="form-error" id="erro-mensagem"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              Enviar mensagem 🐾
+            </button>
+
+            <div class="form-success" id="formSuccess">
+              <span>🎉</span>
+              <strong>Mensagem enviada com sucesso!</strong>
+              <p>Entraremos em contato em até 2 horas. Seu pet agradece! 🐶</p>
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">🐾</span>
+        <span class="logo-text">PetShowp</span>
+        <p>Cuidado com amor desde 2026.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <p class="footer-copy">© 2026 PetShowp. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
